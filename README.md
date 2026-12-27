@@ -8,3 +8,8 @@ Phases link to each other and to the main app site (https://takimahmed.github.io
 Settings, Pages, Deploy from a branch, `main`, folder `/ (root)`. The site is then at https://takimahmed.github.io/conactivy-phase-03/
 
 Names, prices and photos are sample content. Inputs, toggles and payments do nothing. Fonts load from Google Fonts.
+
+## Documents for developers
+- `docs/CLIENT_REQUIREMENTS.md`: the client's requirements (PRD)
+- `docs/DEVELOPER_NOTES.md`: our notes, decisions, rules and open questions
+- `docs/SCREENS.md`: every screen with its file name
